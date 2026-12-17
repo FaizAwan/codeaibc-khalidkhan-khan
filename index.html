@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STRIDE — running &amp; training gear</title>
+  <meta name="description" content="STRIDE demo store: lightweight running shoes, training gear and everyday sportswear.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#shop">Skip to products</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="logo" href="#top">Stride<span class="logo-dot">.</span></a>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-link" data-filter="running" aria-pressed="false">running</button>
+        <button class="nav-link" data-filter="training" aria-pressed="false">training</button>
+        <button class="nav-link" data-filter="lifestyle" aria-pressed="false">lifestyle</button>
+        <button class="nav-link" data-filter="sale" aria-pressed="false">sale</button>
+      </nav>
+      <button class="cart-btn" id="cart-open" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+      <button class="nav-link" data-filter="running">running</button>
+      <button class="nav-link" data-filter="training">training</button>
+      <button class="nav-link" data-filter="lifestyle">lifestyle</button>
+      <button class="nav-link" data-filter="sale">sale</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Built for<br>the run.</h1>
+          <p class="hero-sub">Lightweight racing shoes and training gear, engineered for pace and made to go the distance.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-filter="running">shop running</button>
+            <a class="btn btn-ghost" href="#shop">browse all gear</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 120 80" focusable="false">
+            <path d="M14 58 C14 44 22 38 36 35 L54 22 C59 18 66 19 70 24 L80 36 C96 40 108 46 108 55 L108 62 L14 62 Z" fill="var(--ink)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M14 62 L108 62" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M56 30 L64 37 M63 26 L71 33" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="container strip-inner">
+        <span>free shipping over $75</span>
+        <span>60-day returns</span>
+        <span>member early access to drops</span>
+      </div>
+    </div>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Shop by sport</h2>
+        </div>
+        <div class="cat-grid">
+          <button class="cat-tile reveal" data-filter="running">
+            <span class="cat-name">Running</span>
+            <p>Race-day speed and daily-mile comfort.</p>
+            <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M14 58 C14 44 22 38 36 35 L54 22 C59 18 66 19 70 24 L80 36 C96 40 108 46 108 55 L108 62 L14 62 Z" fill="var(--ink)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="cat-tile reveal" data-filter="training">
+            <span class="cat-name">Training</span>
+            <p>Grip, support and stretch for the floor.</p>
+            <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M34 14 L86 14 L92 60 L68 60 L60 34 L52 60 L28 60 Z" fill="var(--ink)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="cat-tile reveal" data-filter="lifestyle">
+            <span class="cat-name">Lifestyle</span>
+            <p>Everyday pieces that move with you.</p>
+            <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M40 22 L50 13 C52 20 68 20 70 13 L80 22 L96 32 L88 45 L80 40 L80 68 L40 68 L40 40 L32 45 L24 32 Z" fill="var(--ink)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">The drop</h2>
+          <div class="shop-controls">
+            <div class="tabs" role="group" aria-label="Filter products">
+              <button class="chip" data-filter="all" aria-pressed="true">all</button>
+              <button class="chip" data-filter="running" aria-pressed="false">running</button>
+              <button class="chip" data-filter="training" aria-pressed="false">training</button>
+              <button class="chip" data-filter="lifestyle" aria-pressed="false">lifestyle</button>
+              <button class="chip" data-filter="new" aria-pressed="false">new</button>
+              <button class="chip" data-filter="sale" aria-pressed="false">sale</button>
+            </div>
+            <div class="sort">
+              <label for="sort">sort</label>
+              <select id="sort">
+                <option value="featured">featured</option>
+                <option value="price-asc">price: low to high</option>
+                <option value="price-desc">price: high to low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="band theme-dark on-dark">
+      <div class="container band-grid">
+        <div class="band-visual reveal" aria-hidden="true">
+          <svg viewBox="0 0 120 80" focusable="false">
+            <path d="M40 22 L50 13 C52 20 68 20 70 13 L80 22 L96 32 L88 45 L80 40 L80 68 L40 68 L40 40 L32 45 L24 32 Z" fill="var(--accent)" stroke="var(--theme-bg)" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M52 26 L52 36 M68 26 L68 36" stroke="var(--theme-bg)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="band-copy reveal">
+          <h2 class="band-title">Night session</h2>
+          <p>Reflective shells and warm layers for the hours when the streets are quiet and the work isn't.</p>
+          <button class="btn btn-primary" data-filter="lifestyle">shop the collection</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="join" id="join">
+      <div class="container join-inner">
+        <h2 class="section-title">Join the club</h2>
+        <p>Ten percent off your first order plus early access to new drops.</p>
+        <form class="join-form" id="join-form" novalidate>
+          <div class="field">
+            <label for="join-email">Email address</label>
+            <input type="email" id="join-email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <button type="submit" class="btn btn-primary">sign up</button>
+        </form>
+        <p class="form-msg" id="join-msg" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">Stride<span class="logo-dot">.</span></p>
+        <p class="footer-note">A demo sportswear store built for learning. No real orders are placed and no payment is taken.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#top">back to top</a>
+        <a href="#categories">categories</a>
+        <a href="#shop">products</a>
+        <a href="#join">newsletter</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head">
+      <h2 class="cart-title">Your bag</h2>
+      <button class="cart-close" id="cart-close" aria-label="Close bag">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="cart-empty" id="cart-empty">Your bag is empty. Add something built to move.</p>
+    <ul class="cart-lines" id="cart-lines"></ul>
+    <div class="cart-foot" id="cart-foot" hidden>
+      <p class="cart-subtotal"><span>Subtotal</span><span id="cart-subtotal">$0</span></p>
+      <button class="btn btn-primary" id="checkout">checkout</button>
+      <p class="cart-note">Demo store: checkout is not connected and nothing is charged.</p>
+    </div>
+  </aside>
+
+  <div class="modal-overlay" id="quick-overlay" hidden></div>
+  <div class="quick-view" id="quick-view" role="dialog" aria-modal="true" aria-labelledby="quick-name" hidden>
+    <button class="cart-close quick-close" id="quick-close" aria-label="Close quick view">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="quick-media" id="quick-media"></div>
+    <div class="quick-info">
+      <h2 class="quick-name" id="quick-name"></h2>
+      <p class="card-cat" id="quick-cat"></p>
+      <p class="card-price" id="quick-price"></p>
+      <p class="quick-desc" id="quick-desc"></p>
+      <button class="btn btn-primary" id="quick-add">add to bag</button>
+      <p class="cart-note">Demo store: nothing is charged.</p>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
